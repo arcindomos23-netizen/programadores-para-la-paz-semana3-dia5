@@ -27,8 +27,8 @@ const solicitud = http.request(opciones, (respuesta) => {
 })
 
 solicitud.on("error", (error) => {
-  console.log("No se pudo enviar la solicitud POST.")
-  console.log("Verifica que el servidor esté funcionando con npm start.")
+  console.log("No se pudo enviar la solicitud POST, esperemos una proxima vez.")
+  console.log("Verifica que el servidor esté funcionando con npm start. De lo contrario, no se podrá establecer la conexión.")
   console.log("Detalle del error:", error.message)
 })
 

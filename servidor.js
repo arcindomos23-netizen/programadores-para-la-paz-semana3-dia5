@@ -8,14 +8,14 @@ const servidor = http.createServer((request, response) => {
 
   if (request.method === "GET" && request.url === "/") {
     response.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" })
-    response.write("Bienvenida comunidad. Este es el servidor de participación.")
+    response.write("Bienvenida a esta linda comunidad. Este es el servidor de participación comunitaria.Aqui pueden ver y buscar información")
     response.end()
     return
   }
 
   if (request.method === "GET" && request.url === "/propuestas") {
     response.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" })
-    response.write("Lista inicial de propuestas: convivencia, información clara y participación.")
+    response.write("Lista inicial de propuestas comunitarias:empleabilidad, convivencia, información clara y participación.")
     response.end()
     return
   }
@@ -29,7 +29,7 @@ const servidor = http.createServer((request, response) => {
 
     request.on("end", () => {
       response.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" })
-      response.write("Propuesta recibida por el servidor: ")
+      response.write("Propuesta recibida por el servidor, espera información sobre tu propuesta: ")
       response.write(cuerpo)
       response.end()
     })
